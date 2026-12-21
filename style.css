@@ -20,7 +20,22 @@ body{
 header{
     padding: 2rem 4rem;
     border-bottom: 2px solid #29213f;
-    display: block;
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* zwei gleich breite Spalten: Bild | Kontakt */
+    align-items: center;
+    gap: 2rem;
+}
+
+/* auf schmalen Bildschirmen untereinander */
+@media (max-width: 600px) {
+    header {
+        grid-template-columns: 1fr;
+        padding: 2rem;
+    }
+}
+
+header .contact{
+    text-align: center;
 }
 
 header ul{
@@ -48,11 +63,6 @@ header img{
     filter: grayscale(25%);
     margin: 1rem auto;
     max-width: 50%;
-    height: auto;
-}
-
-header th{
-    width: 50%;
     height: auto;
 }
 
