@@ -1,0 +1,91 @@
+
+/* simple reset of browser settings */
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    --primary-text-color: rgb(241, 150, 14); /*eine VAriable definiert für Std. Farbe */
+}
+
+
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: blanchedalmond;
+    color: var(--primary-text-color);
+    font-size: clamp(0.5em,1em,2em);
+}
+
+header{
+    padding: 2rem 4rem;
+    border-bottom: 2px solid #29213f;
+    display: block;
+}
+
+header ul{
+    list-style: none;
+}
+
+/*links im header ins Seitenlayout einpassen */
+header a{
+    color: inherit;
+    text-decoration: none;
+    font-style: normal;
+}
+
+/* links im header mit mouseover leuchten lassen */
+header a:hover {
+    color: hotpink;
+}
+
+/*bild im header rund darstellen*/
+header img{
+    display: block;
+    aspect-ratio: 1; 
+    border-radius: 50%;
+    object-fit: cover; /*Seitenverhätnis bebehalten*/
+    filter: grayscale(25%);
+    margin: 1rem auto;
+    max-width: 50%;
+    height: auto;
+}
+
+header th{
+    width: 50%;
+    height: auto;
+}
+
+h1{
+    text-align: center;
+    color: orangered;
+    text-decoration: underline;
+    /*max-width: 50%;
+    height: auto; */
+
+}
+
+main{
+    margin: 2rem 4rem;
+    max-width: 80ch;
+}
+
+section{
+    margin: 1rem;
+    display: grid;
+}
+
+section li{
+    font-size: .8rem;
+    letter-spacing: 0.5px;
+    margin: .5rem;
+}
+
+footer{
+    margin-left: 75%;
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
